@@ -17,7 +17,7 @@ Before fintech, I built software for public safety, digital TV, medical imaging,
 
 | Period | Company | Role | Highlights |
 | --- | --- | --- | --- |
-| 2023 – present | **Open Co** | Technology Director | Launched BNPL on Amazon Brazil (GeruPay); led projects with CVC, Mobly, Leroy Merlin, VTEX, Positivo, Pichau, Multilaser and others |
+| 2023 – 2026 | **Open Co** | Technology Director | Launched BNPL on Amazon Brazil (GeruPay); led projects with CVC, Mobly, Leroy Merlin, VTEX, Positivo, Pichau, Multilaser and others |
 | 2018 – 2023 | **BoletoFlex** | Co-founder & CTO | Built a BNPL solution for Brazilian e-commerce; acquired by Open Co in 2023 |
 | 2017 – 2018 | **Vality** | Co-founder & CTO | Digital identity startup; the same team evolved the idea into BoletoFlex |
 | 2013 – 2018 | **Sinapse da Inovação** (Santa Catarina State Government) | Developer | Developed the platform behind the state's innovation and startup program |
